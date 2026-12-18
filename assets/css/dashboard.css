@@ -1,0 +1,53 @@
+/* Tema Hijau Simpel - E-SKTM Desa Pelumutan */
+:root,
+[data-bs-theme=light] {
+  --hijau-utama: #1b4332;
+  --hijau-aktif: #2d6a4f;
+
+  --bs-primary: #1b4332;
+  --bs-primary-rgb: 27, 67, 50;
+  --bs-link-color: #198754;
+  --bs-link-color-rgb: 25, 135, 84;
+  --bs-link-hover-color: #14532d;
+  --bs-link-hover-color-rgb: 20, 83, 45;
+}
+
+/* Sidebar hijau solid */
+aside.app-sidebar,
+aside.app-sidebar[data-bs-theme="dark"] {
+  background-color: var(--hijau-utama) !important;
+  --lte-sidebar-color: #d8f3dc;
+  --lte-sidebar-hover-color: #ffffff;
+  --lte-sidebar-hover-bg: rgba(255, 255, 255, 0.1);
+  --lte-sidebar-menu-active-color: #ffffff;
+  --lte-sidebar-menu-active-bg: var(--hijau-aktif);
+  --lte-sidebar-header-color: #95d5b2;
+}
+
+aside.app-sidebar .sidebar-brand {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+aside.app-sidebar .brand-text {
+  color: #ffffff;
+}
+
+/* Class bantu warna hijau */
+.bg-desa-utama {
+  background-color: var(--hijau-utama) !important;
+  color: #ffffff !important;
+}
+
+.bg-desa-aksen {
+  background-color: var(--hijau-aktif) !important;
+  color: #ffffff !important;
+}
+
+.btn-desa {
+  --bs-btn-color: #ffffff;
+  --bs-btn-bg: var(--hijau-utama);
+  --bs-btn-border-color: var(--hijau-utama);
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: var(--hijau-aktif);
+  --bs-btn-hover-border-color: var(--hijau-aktif);
+}
